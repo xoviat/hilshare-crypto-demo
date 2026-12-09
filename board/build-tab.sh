@@ -44,6 +44,6 @@ for board in $BOARDS; do
 done
 elf2tab --kernel-major 2 --kernel-minor 3 \
     --package-name "$PACKAGE_NAME" \
-    --stack 16384 --minimum-footer-size 256 \
+    --stack 32768 --minimum-footer-size 256 \
     --output-file "target/tab/$PACKAGE_NAME.tab" \
     "$@"

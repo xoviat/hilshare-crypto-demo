@@ -18,7 +18,7 @@ use mcu_crypto_asm::mlkem768::{
 
 set_main! {main}
 // Keep this equal to `--stack` in build-tab.sh.
-hilshare_run::stack_size! {0x4000}
+hilshare_run::stack_size! {0x8000}
 
 fn ml_kem_768() -> bool {
     const H_OFFSET: usize = KYBER_POLYVECBYTES + PUBLICKEYBYTES;
