@@ -258,10 +258,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "mcu-crypto-asm"
+version = "0.1.0"
+source = "git+https://github.com/kokroo/mcu-crypto-asm?rev=8110a96866b82af37b89bd20bde639fd0dc1a3b3#8110a96866b82af37b89bd20bde639fd0dc1a3b3"
+
+[[package]]
 name = "my-app"
 version = "0.1.0"
 dependencies = [
  "hilshare-run",
  "libtock",
  "libtock_build_scripts",
+ "mcu-crypto-asm",
 ]

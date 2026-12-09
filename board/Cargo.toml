@@ -13,6 +13,7 @@ publish = false
 [dependencies]
 hilshare-run = { git = "https://github.com/hilshare/run", tag = "v0.1.1" }
 libtock = { git = "https://github.com/tock/libtock-rs", rev = "b7f17591e43607474958ed7d117ba831e54e1017" }
+mcu-crypto-asm = { git = "https://github.com/kokroo/mcu-crypto-asm", rev = "8110a96866b82af37b89bd20bde639fd0dc1a3b3" }
 
 [build-dependencies]
 libtock_build_scripts = { git = "https://github.com/tock/libtock-rs", rev = "b7f17591e43607474958ed7d117ba831e54e1017" }
