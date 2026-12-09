@@ -34,5 +34,7 @@ fn main() {
     };
     run.check("fibonacci")
         .expect(FIBONACCI_EXPECTED, || fibonacci(black_box(FIBONACCI_INPUT)));
+    run.check("fibonacci")
+        .expect(FIBONACCI_EXPECTED, || fibonacci(black_box(FIBONACCI_INPUT)));
     run.finish();
 }
